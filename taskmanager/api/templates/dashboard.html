@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Welcome, {{ user.username }}</h3>
+
+<p>Your JWT Access Token (stored in session):</p>
+<pre style="white-space:break-spaces; word-wrap:break-word;">{{ access }}</pre>
+
+<p>Your Refresh Token:</p>
+<pre style="white-space:break-spaces; word-wrap:break-word;">{{ refresh }}</pre>
+
+<hr>
+<p>
+  You can use the above access token in Postman for API calls:
+</p>
+<pre>Authorization: Bearer &lt;access&gt;</pre>
+
+<hr>
+<p>
+  Quick links:
+  <a href="/api/tasks/">Tasks API (list/create)</a>
+</p>
+{% endblock %}
